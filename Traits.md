@@ -11,7 +11,7 @@ _Traits_ are particular kinds of capabilities that a class may have.
 | [`Solid`](Traits%3a%3aSolid) | May have [meshes](Mesh) |
 | [`Spatial`](Traits%3a%3aSpatial) | Has co-ordinates |
 
-## Traits versus Behaviours
+## Traits and Behaviours
 
 Traits help to define what a class _is_. Traits are specified at compile-time as part of a class definition.
 
