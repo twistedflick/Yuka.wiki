@@ -73,7 +73,7 @@ obj->release();
 |---|---|
 | [`Scene::ObjectAddedToScene`](Events%3a%3aSceneObjectAddedToScene) | this or a child object is added to a scene |
 | [`Scene::ObjectRemovedFromScene`](Events%3a%3aSceneObjectRemovedFromScene) | this or a child object is removed from the scene |
-| [`Scene::ObjectUpdate`](Events%3a%3aSceneObjectUpdate) | [behaviours](Behaviours) should update this object's [state](Traits#State) | 
+| [`Scene::ObjectUpdate`](Events%3a%3aSceneObjectUpdate) | [behaviours](Behaviours) should update this object's [state](Traits#state) | 
 | [`Scene::ObjectReparented`](Events%3a%3aSceneObjectReparented) | this object is added as a child of another object |
 | [`Scene::ObjectOrphaned`](Events%3a%3aSceneObjectOrphaned) | this object is removed from its parent object |
 
