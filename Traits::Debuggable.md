@@ -1,5 +1,3 @@
-# Traits::Debuggable
-
 Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http://en.cppreference.com/w/cpp/header/ostream), such as [`std::clog`](https://en.cppreference.com/w/cpp/io/clog), using `operator<<`.
 
 ## Inheritance
@@ -8,7 +6,7 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 
 ## Public instance methods
 
-* `virtual void `[`dump`](Traits::Debuggable::dump)`(void) const;`
+* `virtual void` [`dump`](Traits::Debuggable::dump) `(void) const;`
 
 ## Public class methods
 
