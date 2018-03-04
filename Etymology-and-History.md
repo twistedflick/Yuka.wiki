@@ -1,6 +1,8 @@
 # Etymology
 
+<img src="https://raw.githubusercontent.com/twistedflick/Yuka/master/Resources/Logo/logo-wr-t-256x@2x.png" height="128" alt="" align="left" valign="top">
 “Yuka” (床) literally means “floor” in Japanese, but like many Japanese words it has different meanings in certain contexts.
+
 
 In _Bunraku (文楽)_, a form of traditional Japanese puppet theatre, _Yuka_ refers to the special stage where musicians perform. This is where this project gets its name.
 
