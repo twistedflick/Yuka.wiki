@@ -5,7 +5,7 @@ The base class for [reference-counted](Reference-counting) objects.
 | Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
 | [Reference-counted?](Reference-counting) | Yes |
 | [Traits](Traits) | [`Debuggable`](Traits%3a%3aDebuggable), [`Identifiable`](Traits%3a%3aIdentifiable), and [`Scriptable`](Traits%3a%3aScriptable) |
-| Subclasses |  [`SceneObject`](SceneObject), [`Behaviour`](Behaviours%3a%3aBehaviour), and [`SceneParser`](SceneParser) |
+| Subclasses |  [`Behaviour`](Behaviours%3a%3aBehaviour), [`SceneObject`](SceneObject), and [`SceneParser`](SceneParser) |
 | Source header | [`Yuka/Object.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Object.hh) |
 | Source | [`Object.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/Object.cc) |
 
@@ -31,4 +31,3 @@ There are relatively few direct subclasses of `Object`, but most notable amongst
 ## See also
 
 * [`SceneObject`](SceneObject), [_Traits_](Traits), [_Reference-counting_](Reference-counting)
-
