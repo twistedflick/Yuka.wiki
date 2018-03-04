@@ -1,4 +1,4 @@
-Many classes (all of those ultimately derived from [`Object`](Object)) employ _reference-counting_ as a means of managing the lifecycle of an instance.
+Many classes (all of those ultimately derived from [`Object`](Object)) employ _manual reference-counting_ as a means of managing the lifecycle of an instance.
 
 All reference-counted objects have a private reference count: a positive integer which reflects how many users of the object (such as instances of other classes) hold references to it.
 
