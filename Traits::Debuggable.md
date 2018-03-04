@@ -1,16 +1,23 @@
 Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http://en.cppreference.com/w/cpp/header/ostream), such as [`std::clog`](https://en.cppreference.com/w/cpp/io/clog), using `operator<<`.
 
-## Inheritance
+| Class information | &nbsp; |
+|---|---|
+| Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
+| [Reference-counted?](Reference-counting) | *No* (traits themselves are not reference-counted, but classes exhibiting them often will be) |
+| Derived from | [`Trait`](Traits%3a%3aTrait)
+| Source header | [`Yuka/Traits/Debuggable.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Traits/Debuggable.hh) |
+| Source | [`Traits/Debuggable.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/Traits/Debuggable.cc) |
 
-`Traits::Debuggable` is derived from [`Trait`](Traits%3a%3aTrait).
+## Public class methods
+
+| Method | Description |
+|---|---|
+| [`debug`](Trait%3a%3aDebuggable%3a%3adebug) | Enable debugging output when dumping objects |
+
 
 ## Public instance methods
 
 * `virtual void `[`dump`](Traits%3a%3aDebuggable%3a%3adump)`(void) const;`
-
-## Public class methods
-
-* `static void `[`debug`](Trait%3a%3aDebuggable%3a%3adebug)`(void);`
 
 ## Example
 
