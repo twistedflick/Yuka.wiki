@@ -26,6 +26,8 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 
 ## Example
 
+### C++
+
 ```c++
 
 Scene *scene = Yuka::Scene::sceneFromPath(argv[1]);
