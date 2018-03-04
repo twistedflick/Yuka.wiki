@@ -5,8 +5,8 @@ The base class for all objects (lights, props, etc.) which can appear within a [
 | Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
 | Derived from | [`Object`](Object) |
 | [Reference-counted?](Reference-counting) | Yes |
-| [Traits](Traits) | [`Debuggable`](Traits%3a%3aDebuggable), [`Identifiable`](Traits%3a%3aIdentifiable), [`Scriptable`](Traits%3a%3aScriptable), [`Flexible`](Traits%3a%3aFlexible), [`Observable`](Traits%3a%3aObservable) |
-| Subclasses |  [`Prop`](Prop), [`Light`](Light), [`Group`](Group) and [`Scene`](Scene) |
+| [Traits](Traits) | [`Debuggable`](Traits%3a%3aDebuggable), [`Identifiable`](Traits%3a%3aIdentifiable), [`Scriptable`](Traits%3a%3aScriptable), [`Flexible`](Traits%3a%3aFlexible), and [`Observable`](Traits%3a%3aObservable) |
+| Subclasses |  [`Prop`](Prop), [`Light`](Light), [`Group`](Group), and [`Scene`](Scene) |
 | Source header | [`Yuka/SceneObject.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/SceneObject.hh) |
 | Source | [`SceneObject.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/SceneObject.cc) |
 
