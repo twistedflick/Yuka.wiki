@@ -16,4 +16,6 @@ From [Mo McRoberts](https://github.com/nevali):—
 
 "Yuka is an attempt to resolve this—not by designing and creating a AAA-quality engine and taking years to do it, but instead spending a few weeks putting together something that would be reasonably achievable by students at this level, but also adheres to some *realistic* best-practices around version control, development approach, documentation, continuous integration, and cross-platform portability.
 
+"It's should be noted that Yuka is a personal project which has not been developed using either BBC nor UWS resources.
+
 "You can read my original checklist-style notes in my [public Notebook](https://github.com/nevali/notebook/blob/master/Ding.md) repository."
