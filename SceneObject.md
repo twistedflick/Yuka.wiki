@@ -55,27 +55,27 @@ obj->release();
 
 | Method | Description |
 |---|---|
-| [`sceneObjectWithKind`](SceneObject%3a%3asceneObjectWithKind) | Create a new scene object |
+| [`sceneObjectWithKind`](SceneObject%3a%3asceneObjectWithKind) | Create a new `SceneObject` instance |
 
 ## Public instance methods
 
 | Method | Description |
 |---|---|
-| [`add`](SceneObject%3a%3aadd) | Add an object to the scene as a child of this one |
-| [`remove`](SceneObject%3a%3aremove) | Remove an existing child from the scene |
-| [`apply`](SceneObject%3a%3aapply) | Apply a set of properties to an object |
-| [`parent`](SceneObject%3a%3aparent) | Obtain a pointer to this object's immediate parent (container) |
-| [`scene`](SceneObject%3a%3ascene) | Obtain a pointer to the scene this object is currently part of |
+| [`add`](SceneObject%3a%3aadd) | Add a `SceneObject` to the scene as a child of this one |
+| [`remove`](SceneObject%3a%3aremove) | Remove one of our existing children from the scene |
+| [`apply`](SceneObject%3a%3aapply) | Apply a set of properties to this object |
+| [`parent`](SceneObject%3a%3aparent) | Obtain a pointer to this object's immediate parent (containing) `SceneObject` |
+| [`scene`](SceneObject%3a%3ascene) | Obtain a pointer to the [`Scene`](Scene) this object is currently part of |
 
 ## Events
 
-| Event | Description |
+| Event | Fires when… |
 |---|---|
-| [`Scene::ObjectAddedToScene`](Events%3a%3aSceneObjectAddedToScene) | Fires when this or a child object is added to a scene |
-| [`Scene::ObjectRemovedFromScene`](Events%3a%3aSceneObjectRemovedFromScene) | Fires when this or a child object is removed from the scene |
-| [`Scene::ObjectUpdate`](Events%3a%3aSceneObjectUpdate) | Fires when [behaviours](Behaviours) should update this object's [state](Traits#State) | 
-| [`Scene::ObjectReparented`](Events%3a%3aSceneObjectReparented) | Fires when this object is added as a child of another object |
-| [`Scene::ObjectOrphaned`](Events%3a%3aSceneObjectOrphaned) | Fires when this object is removed from its parent object |
+| [`Scene::ObjectAddedToScene`](Events%3a%3aSceneObjectAddedToScene) | this or a child object is added to a scene |
+| [`Scene::ObjectRemovedFromScene`](Events%3a%3aSceneObjectRemovedFromScene) | this or a child object is removed from the scene |
+| [`Scene::ObjectUpdate`](Events%3a%3aSceneObjectUpdate) | [behaviours](Behaviours) should update this object's [state](Traits#State) | 
+| [`Scene::ObjectReparented`](Events%3a%3aSceneObjectReparented) | this object is added as a child of another object |
+| [`Scene::ObjectOrphaned`](Events%3a%3aSceneObjectOrphaned) | this object is removed from its parent object |
 
 ## See also
 
