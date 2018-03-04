@@ -1,1 +1,1 @@
-Welcome to the Yuka wiki!
+[[https://raw.githubusercontent.com/twistedflick/Yuka/master/Resources/Logo/logo-wr-t.png|alt=Yuka|width=256]]
