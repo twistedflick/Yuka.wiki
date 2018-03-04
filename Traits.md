@@ -2,7 +2,7 @@ _Traits_ are particular kinds of capabilities that a class may have.
 
 | Trait | Instance capabilities |
 |---|---|
-| [`Debuggable`](Traits%3a%3aDebuggable) | Can be dumped to a `std::ostream` |
+| [`Debuggable`](Traits%3a%3aDebuggable) | Can be dumped to [an output stream](http://en.cppreference.com/w/cpp/header/ostream) |
 | [`Flexible`](Traits%3a%3aFlexible) | Can have [behaviours](Behaviours) attached to them |
 | [`Identifiable`](Traits%3a%3aIdentifiable) | Read-only properties which describe at run time what kind of object they are |
 | [`Listening`](Traits%3a%3aListening) | Can receive [events](Events) from [observable instances](Traits%3a%3aObservable) |
