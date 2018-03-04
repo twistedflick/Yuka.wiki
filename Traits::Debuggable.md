@@ -14,10 +14,11 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 |---|---|
 | [`debug`](Trait%3a%3aDebuggable%3a%3adebug) | Enable debugging output when dumping objects |
 
-
 ## Public instance methods
 
-* `virtual void `[`dump`](Traits%3a%3aDebuggable%3a%3adump)`(void) const;`
+| Method | Description |
+|---|---|
+| [`dump`](Trait%3a%3aDebuggable%3a%3adump) | Dump this object to `std::clog` |
 
 ## Example
 
@@ -26,3 +27,7 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 Scene *scene = Yuka::Scene::sceneFromPath(argv[1]);
 std::clog << scene << "\n";
 ```
+
+## See also
+
+* [`Identifiable` trait](Traits%3a%3aIdentifiable)
