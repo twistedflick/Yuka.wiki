@@ -16,7 +16,7 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 
 | Method | Description |
 |---|---|
-| [`debug`](Trait%3a%3aDebuggable%3a%3adebug) | Enable debugging output when dumping objects |
+| [`debug`](Trait%3a%3aDebuggable%3a%3adebug) | Enable verbose debugging output when dumping objects |
 
 ## Public instance methods
 
