@@ -6,3 +6,4 @@
 * [Class reference](Class-reference)
 * [Licensing](Licensing)
 * [Logos](Logos)
+* [Etymology and history](Etymology-and-History)
