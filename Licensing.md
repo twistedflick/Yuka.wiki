@@ -14,7 +14,7 @@ Any bundled artwork, audio files, models, and so on will have their own licensin
 
 The Yuka logo, and other works derived from it such as icon designs and promotional materials, are *not* licensed according to the terms of the Apache License, version 2.0.
 
-The current use and redistribution terms for these assets are included in the source repository alongside the assets themselves.
+The current use and redistribution terms for these assets are [included in the source repository alongside the assets themselves](https://github.com/twistedflick/Yuka/tree/master/Resources/Logo).
 
 ## Redistributing "non-free assets"
 
