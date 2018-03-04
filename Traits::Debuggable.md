@@ -6,7 +6,7 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 
 ## Public instance methods
 
-* `virtual void` [`dump`](Traits%3a%3aDebuggable%3a%3adump) `(void) const;`
+* `virtual void `[`dump`](Traits%3a%3aDebuggable%3a%3adump)`(void) const;`
 
 ## Public class methods
 
