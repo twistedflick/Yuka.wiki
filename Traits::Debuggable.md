@@ -3,7 +3,7 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 | Class information | &nbsp; |
 |---|---|
 | Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
-| [Reference-counted?](Reference-counting) | **No** (See note 1 below)  |
+| [Reference-counted?](Reference-counting) | **No**<br>_See note 1 (below)_  |
 | Derived from | [`Trait`](Traits%3a%3aTrait)
 | Source header | [`Yuka/Traits/Debuggable.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Traits/Debuggable.hh) |
 | Source | [`Traits/Debuggable.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/Traits/Debuggable.cc) |
