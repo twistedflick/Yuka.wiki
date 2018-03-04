@@ -17,7 +17,7 @@ Sometimes, it can be necessary for two objects to hold pointers to each other: f
 
 If both pointers are reference-counted as described above, the result is a circular dependency, preventing either object from ever being destroyed.
 
-To prevent this, _one_ of the pointers should be designated *weak*: that is, it's just an ordinary pointer to an object, and the `retain()` and `release()` methods are not called when the pointer is stored or reset. You must exercise careful judgement as to which object should maintain the weak reference to the other.
+To avoid this situation arising, _one_ of the pointers should be designated *weak*: that is, it's just an ordinary pointer to an object, and the `retain()` and `release()` methods are not called when the pointer is stored or reset. You must exercise careful judgement as to which object should maintain the weak reference to the other.
 
 For example, in a parent/child relationship, the parent will typically hold a _strong_ reference to the child, while the child will hold a _weak_ reference to the parent: if it was the other way around, releasing the last remaining reference to a child could cause an entire chain of objects (from the child upwards) to be unexpectedly released, which is almost certainly undesirable. In contrast, the strong-child/weak-parent pattern means that, for example, [scene objects](SceneObject) can be added to a [scene](Scene), and will continue to exist as part of the scene until either they are explicitly removed, or until the scene itself is destroyed.
 
