@@ -2,17 +2,29 @@ The base class for all objects (lights, props, etc.) which can appear within a [
 
 | Class information | &nbsp; |
 |---|---|
-| Include (C++) | `Yuka/Yuka.hh` |
+| Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
 | Derived from | [`Object`](Object) |
 | [Reference-counted?](Reference-counting) | Yes |
 | [Traits](Traits) | [`Debuggable`](Traits%3a%3aDebuggable), [`Identifiable`](Traits%3a%3aIdentifiable), [`Scriptable`](Traits%3a%3aScriptable), [`Flexible`](Traits%3a%3aFlexible), [`Observable`](Traits%3a%3aObservable) |
 | Subclasses |  [`Prop`](Prop), [`Light`](Light), [`Group`](Group) and [`Scene`](Scene) |
+| Source header | [`Yuka/SceneObject.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/SceneObject.hh) |
+| Source | [`SceneObject.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/SceneObject.cc) |
 
-## Creating instances of SceneObject
+## When to use SceneObject
 
 You cannot create instances of SceneObject directly.
 
 Instead, call [`Yuka::SceneObject::sceneObjectWithKind()`](SceneObject%3a%3asceneObjectWithKind), specifying the kind of object you need to create (e.g., `Sphere`, `Actor`, etc.) and a set of [properties](SceneObject%3a%aProperties) to apply to it.
+
+## When to subclass SceneObject
+
+Generally, it should not be necessary to subclass `SceneObject`—creating new [behaviours](Behaviours) will usually accomplish the same goals.
+
+However, if you need to implement a new [trait](Traits) in order to support some new kinds of behaviours, then you would need to create scene object classes which have that trait so that the behaviours can function.
+
+## Notable subclasses
+
+There are relatively few direct subclasses of `SceneObject` and they are all fundamental to a typical scene. Most important amongst these is [`Scene`](Scene), itself a subclass of `SceneObject`—that is, a scene is a scene object like any other: it can have properties, attached behaviours, be [observed](Traits%3a%3aObservable), and even be inserted into another scene.
 
 ## Example
 
@@ -55,4 +67,3 @@ obj = Yuka::SceneObject::sceneObjectWithKind("Sphere", props);
 ## See also
 
 * [`Scene`](Scene), [_Behaviours_](Behaviours), [_Traits_](Traits)
-
