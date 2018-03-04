@@ -34,8 +34,21 @@ There are relatively few direct subclasses of `SceneObject` and they are all fun
 Yuka::SceneObject *obj;
 Yuka::SceneObject::Properties props;
 
+/* Define the properties we wish to set on the new object;
+ * this one will simply have an identifier within the scene
+ * it would be hypothetically added to.
+ */
 props["@id"] = "ball";
+/* Now create a "Sphere" object, supplying it our properties */
 obj = Yuka::SceneObject::sceneObjectWithKind("Sphere", props);
+if(!obj)
+{
+   /* Handle error */
+}
+/* Do something with the newly created object */
+myscene->add(obj);
+/* Release our reference to the sphere */
+obj->release();
 ```
 
 ## Public class methods
