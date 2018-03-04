@@ -2,15 +2,15 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 
 ## Inheritance
 
-`Traits::Debuggable` is derived from [`Trait`](Traits::Trait).
+`Traits::Debuggable` is derived from [`Trait`](Traits%3a%3aTrait).
 
 ## Public instance methods
 
-* `virtual void` [`dump`](Traits::Debuggable::dump) `(void) const;`
+* `virtual void` [`dump`](Traits%3a%3aDebuggable%3a%3adump) `(void) const;`
 
 ## Public class methods
 
-* `static void `[`debug`](Traits::Debuggable::debug)`(void);`
+* `static void `[`debug`](Trait%3a%3aDebuggable%3a%3adebug)`(void);`
 
 ## Example
 
