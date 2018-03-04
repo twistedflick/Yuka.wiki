@@ -34,3 +34,28 @@ For example, a [`Prop`](Prop) exhibits the [`Spatial`](Traits%3a%3aSpatial) trai
 ```
 
 A [`Transform`](Behaviours%3a%3aTransform) is the typical way to alter the spatial state, but other behaviours may also modify it.
+
+## Adding traits to your own classes
+
+To add a trait to one of your own classes, incorporate it as a _virtual base class_. For example, [`SceneObject`](SceneObject) has the following class definition:
+
+```c++
+
+class SceneObject:
+	public Object,
+	public virtual Traits::Flexible,
+	public virtual Traits::Observable
+{
+	/* Class body omitted */
+}
+```
+
+Some traits will also require you to override certain methods in order to be most useful. Where this is required or recommended, it will be noted in the trait reference.
+
+For example, to use the [`Identifiable` trait](Traits%3a%3aIdentifiable), you should override the [`kind()`](Traits%3a%3aIdentifiable%3a%3akind) method to return the name of your class.
+
+## Implementing new traits
+
+You can implement new traits by constructing a new class which derives from [`Trait`](Traits%3a%3aTrait). Note that without creating new classes, or modifying existing ones, no instances will exhibit your new trait.
+
+Consider carefully whether it’s necessary to create a new trait: often, [behaviours](Behaviours) can accomplish what you need.
