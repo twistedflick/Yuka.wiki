@@ -15,4 +15,4 @@ std::clog << obj << "\n";
 
 ## See also
 
-* [`Traits::Debuggable`](Traits%3a%aDebuggable)
+* [`Traits::Debuggable`](Traits%3a%3aDebuggable)
