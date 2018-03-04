@@ -4,3 +4,4 @@
   * [Behaviours](Behaviours)
   * [Events](Events)
 * [Class reference](Class-reference)
+* [Licensing](Licensing)
