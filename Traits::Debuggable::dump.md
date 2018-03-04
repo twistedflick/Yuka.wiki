@@ -1,7 +1,3 @@
-# [Traits::Debuggable](Traits::Debuggable)::dump
-
-## Synopsis
-
 ```c++
 public:
   virtual void Traits::Debuggable::dump(void) const;
@@ -16,3 +12,7 @@ The `dump()` method is provided for convenience:
 obj->dump();
 std::clog << obj << "\n";
 ```
+
+## See also
+
+* [`Traits::Debuggable`](Traits%3a%aDebuggable)
