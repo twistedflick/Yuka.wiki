@@ -1,1 +1,1 @@
-[[https://raw.githubusercontent.com/twistedflick/Yuka/master/Resources/Logo/logo-wr-t.png|alt=Yuka|width=256]]
+<img src="https://raw.githubusercontent.com/twistedflick/Yuka/master/Resources/Logo/logo-wr-t-1024x.png" width="256" alt="Yuka">
