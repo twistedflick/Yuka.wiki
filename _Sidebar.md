@@ -5,3 +5,4 @@
   * [Events](Events)
 * [Class reference](Class-reference)
 * [Licensing](Licensing)
+* [Logos](Logos)
