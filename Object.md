@@ -15,7 +15,7 @@ You cannot create instances of `Object` directly, and as such instances have no 
 
 ## When to subclass `Object`
 
-You should subclass `Object` when you want to create a new kind of [reference-counted](Reference-counting) class providing capabilities 
+You should subclass `Object` when you want to create a new kind of [reference-counted](Reference-counting) class providing capabilities an existing class does not offer.
 
 ## Notable subclasses
 
