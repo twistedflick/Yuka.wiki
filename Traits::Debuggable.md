@@ -3,10 +3,14 @@ Instances with the `Debuggable` trait can be dumped to a [`std::ostream`](http:/
 | Class information | &nbsp; |
 |---|---|
 | Include (C++) | [`Yuka/Yuka.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Yuka.hh) |
-| [Reference-counted?](Reference-counting) | *No* (traits themselves are not reference-counted, but classes exhibiting them often will be) |
+| [Reference-counted?](Reference-counting) | **No** (See note 1 below)  |
 | Derived from | [`Trait`](Traits%3a%3aTrait)
 | Source header | [`Yuka/Traits/Debuggable.hh`](https://github.com/twistedflick/Yuka/blob/master/Headers/Yuka/Traits/Debuggable.hh) |
 | Source | [`Traits/Debuggable.cc`](https://github.com/twistedflick/Yuka/blob/master/Sources/Traits/Debuggable.cc) |
+
+### Notes
+
+1. Traits themselves are not reference-counted, but classes exhibiting them often will be. See the reference for the class exhibiting this trait for information on whether instances' lifecycles are managed through reference-counting.
 
 ## Public class methods
 
